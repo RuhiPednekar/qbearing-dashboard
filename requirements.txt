@@ -1,0 +1,10 @@
+streamlit>=1.37
+numpy
+pandas
+scipy
+plotly
+scikit-learn
+# Only needed for the circuit diagram on the Quantum Engine page (everything else is NumPy):
+matplotlib
+pylatexenc
+qiskit>=1.0,<2.0
